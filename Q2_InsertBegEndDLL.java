@@ -15,6 +15,18 @@ public class Q2_InsertBegEndDLL {
     static Node head = null;
     static Node tail = null;
 
+    static void insertAtBeginning(int x) {
+        Node newNode = new Node(x);
+        if (head == null) {
+            head = newNode;
+            tail = newNode;
+            return;
+        }
+        newNode.next = head;
+        head.prev = newNode;
+        head = newNode;
+    }
+
     static void appendInitial(int val) {
         Node newNode = new Node(val);
         if (head == null) {
