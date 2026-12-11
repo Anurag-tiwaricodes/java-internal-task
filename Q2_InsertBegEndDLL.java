@@ -27,6 +27,18 @@ public class Q2_InsertBegEndDLL {
         head = newNode;
     }
 
+    static void insertAtEnd(int y) {
+        Node newNode = new Node(y);
+        if (tail == null) {
+            head = newNode;
+            tail = newNode;
+            return;
+        }
+        newNode.prev = tail;
+        tail.next = newNode;
+        tail = newNode;
+    }
+
     static void appendInitial(int val) {
         Node newNode = new Node(val);
         if (head == null) {
@@ -50,6 +62,12 @@ public class Q2_InsertBegEndDLL {
         for (int i = 0; i < n; i++) {
             appendInitial(sc.nextInt());
         }
+
+        int x = sc.nextInt();
+        int y = sc.nextInt();
+
+        insertAtBeginning(x);
+        insertAtEnd(y);
 
         sc.close();
     }
