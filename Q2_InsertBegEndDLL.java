@@ -39,16 +39,26 @@ public class Q2_InsertBegEndDLL {
         tail = newNode;
     }
 
-    static void appendInitial(int val) {
-        Node newNode = new Node(val);
-        if (head == null) {
-            head = newNode;
-            tail = newNode;
-        } else {
-            newNode.prev = tail;
-            tail.next = newNode;
-            tail = newNode;
+    static void printList() {
+        Node curr = head;
+        while (curr != null) {
+            System.out.print(curr.data);
+            if (curr.next != null) {
+                System.out.print(" ");
+            }
+            curr = curr.next;
         }
+        System.out.println();
+
+        curr = tail;
+        while (curr != null) {
+            System.out.print(curr.data);
+            if (curr.prev != null) {
+                System.out.print(" ");
+            }
+            curr = curr.prev;
+        }
+        System.out.println();
     }
 
     public static void main(String[] args) {
@@ -60,7 +70,7 @@ public class Q2_InsertBegEndDLL {
 
         int n = sc.nextInt();
         for (int i = 0; i < n; i++) {
-            appendInitial(sc.nextInt());
+            insertAtEnd(sc.nextInt());
         }
 
         int x = sc.nextInt();
@@ -68,6 +78,8 @@ public class Q2_InsertBegEndDLL {
 
         insertAtBeginning(x);
         insertAtEnd(y);
+
+        printList();
 
         sc.close();
     }
