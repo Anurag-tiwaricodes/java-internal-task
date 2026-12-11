@@ -27,6 +27,24 @@ public class Q3_InsertAfterPosDLL {
         }
     }
 
+    static void insertAfterPosition(int x, int p) {
+        Node curr = head;
+        for (int i = 0; i < p && curr != null; i++) {
+            curr = curr.next;
+        }
+        if (curr == null) {
+            return;
+        }
+
+        Node newNode = new Node(x);
+        newNode.prev = curr;
+        newNode.next = curr.next;
+        if (curr.next != null) {
+            curr.next.prev = newNode;
+        }
+        curr.next = newNode;
+    }
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         if (!sc.hasNextInt()) {
