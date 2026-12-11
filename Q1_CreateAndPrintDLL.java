@@ -1,0 +1,32 @@
+import java.util.Scanner;
+
+public class Q1_CreateAndPrintDLL {
+
+    static class Node {
+        int data;
+        Node prev;
+        Node next;
+
+        Node(int data) {
+            this.data = data;
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        if (!sc.hasNextInt()) {
+            sc.close();
+            return;
+        }
+
+        int n = sc.nextInt();
+        Node head = null;
+        Node tail = null;
+
+        for (int i = 0; i < n; i++) {
+            int val = sc.nextInt();
+        }
+
+        sc.close();
+    }
+}
