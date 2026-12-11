@@ -25,6 +25,16 @@ public class Q1_CreateAndPrintDLL {
 
         for (int i = 0; i < n; i++) {
             int val = sc.nextInt();
+            Node newNode = new Node(val);
+
+            if (head == null) {
+                head = newNode;
+                tail = newNode;
+            } else {
+                newNode.prev = tail;
+                tail.next = newNode;
+                tail = newNode;
+            }
         }
 
         sc.close();
