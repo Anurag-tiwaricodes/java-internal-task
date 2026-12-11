@@ -41,8 +41,34 @@ public class Q3_InsertAfterPosDLL {
         newNode.next = curr.next;
         if (curr.next != null) {
             curr.next.prev = newNode;
+        } else {
+            tail = newNode;
         }
         curr.next = newNode;
+    }
+
+    static void printForward() {
+        Node curr = head;
+        while (curr != null) {
+            System.out.print(curr.data);
+            if (curr.next != null) {
+                System.out.print(" ");
+            }
+            curr = curr.next;
+        }
+        System.out.println();
+    }
+
+    static void printBackward() {
+        Node curr = tail;
+        while (curr != null) {
+            System.out.print(curr.data);
+            if (curr.prev != null) {
+                System.out.print(" ");
+            }
+            curr = curr.prev;
+        }
+        System.out.println();
     }
 
     public static void main(String[] args) {
@@ -59,6 +85,10 @@ public class Q3_InsertAfterPosDLL {
 
         int x = sc.nextInt();
         int p = sc.nextInt();
+
+        insertAfterPosition(x, p);
+        printForward();
+        printBackward();
 
         sc.close();
     }
