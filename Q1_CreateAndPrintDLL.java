@@ -37,6 +37,33 @@ public class Q1_CreateAndPrintDLL {
             }
         }
 
+        printForward(head);
+        printBackward(tail);
+
         sc.close();
+    }
+
+    static void printForward(Node head) {
+        Node curr = head;
+        while (curr != null) {
+            System.out.print(curr.data);
+            if (curr.next != null) {
+                System.out.print(" ");
+            }
+            curr = curr.next;
+        }
+        System.out.println();
+    }
+
+    static void printBackward(Node tail) {
+        Node curr = tail;
+        while (curr != null) {
+            System.out.print(curr.data);
+            if (curr.prev != null) {
+                System.out.print(" ");
+            }
+            curr = curr.prev;
+        }
+        System.out.println();
     }
 }
