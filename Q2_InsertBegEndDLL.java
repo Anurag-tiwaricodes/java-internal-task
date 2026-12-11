@@ -1,0 +1,44 @@
+import java.util.Scanner;
+
+public class Q2_InsertBegEndDLL {
+
+    static class Node {
+        int data;
+        Node prev;
+        Node next;
+
+        Node(int data) {
+            this.data = data;
+        }
+    }
+
+    static Node head = null;
+    static Node tail = null;
+
+    static void appendInitial(int val) {
+        Node newNode = new Node(val);
+        if (head == null) {
+            head = newNode;
+            tail = newNode;
+        } else {
+            newNode.prev = tail;
+            tail.next = newNode;
+            tail = newNode;
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        if (!sc.hasNextInt()) {
+            sc.close();
+            return;
+        }
+
+        int n = sc.nextInt();
+        for (int i = 0; i < n; i++) {
+            appendInitial(sc.nextInt());
+        }
+
+        sc.close();
+    }
+}
