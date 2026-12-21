@@ -166,6 +166,9 @@ public class StackProblems {
             case 3:
                 q3ValidParentheses(sc);
                 break;
+            case 4:
+                q4RemoveDuplicates(sc);
+                break;
             default:
                 System.out.println("Invalid choice");
         }
