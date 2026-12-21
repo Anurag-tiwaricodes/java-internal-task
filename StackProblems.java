@@ -22,6 +22,13 @@ public class StackProblems {
         boolean isEmpty() {
             return top == -1;
         }
+
+        void push(int x) {
+            if (top == arr.length - 1) {
+                return;
+            }
+            arr[++top] = x;
+        }
     }
 
     public static void main(String[] args) {
