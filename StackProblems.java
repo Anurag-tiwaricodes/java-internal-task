@@ -114,6 +114,11 @@ public class StackProblems {
                 }
             }
         }
+
+        if (!st.isEmpty()) {
+            isValid = false;
+        }
+        System.out.println(isValid);
     }
 
     public static void main(String[] args) {
