@@ -13,6 +13,15 @@ public class StackProblems {
     static class ArrayStack {
         int[] arr;
         int top;
+
+        ArrayStack(int size) {
+            arr = new int[size];
+            top = -1;
+        }
+
+        boolean isEmpty() {
+            return top == -1;
+        }
     }
 
     public static void main(String[] args) {
