@@ -45,6 +45,26 @@ public class StackProblems {
         }
     }
 
+    static void q1StackUsingArray(Scanner sc) {
+        if (!sc.hasNextInt()) {
+            return;
+        }
+        int q = sc.nextInt();
+        ArrayStack st = new ArrayStack(Math.max(1000, q));
+
+        for (int i = 0; i < q; i++) {
+            String op = sc.next();
+            if (op.equals("push")) {
+                int x = sc.nextInt();
+                st.push(x);
+            } else if (op.equals("pop")) {
+                System.out.println(st.pop());
+            } else if (op.equals("peek")) {
+                System.out.println(st.peek());
+            }
+        }
+    }
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         sc.close();
