@@ -36,6 +36,13 @@ public class StackProblems {
             }
             return arr[top--];
         }
+
+        int peek() {
+            if (isEmpty()) {
+                return -1;
+            }
+            return arr[top];
+        }
     }
 
     public static void main(String[] args) {
