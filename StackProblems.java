@@ -67,6 +67,20 @@ public class StackProblems {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        System.out.print("Enter question number (1-4): ");
+        if (!sc.hasNextInt()) {
+            sc.close();
+            return;
+        }
+        int choice = sc.nextInt();
+
+        switch (choice) {
+            case 1:
+                q1StackUsingArray(sc);
+                break;
+            default:
+                System.out.println("Invalid choice");
+        }
         sc.close();
     }
 }
