@@ -138,6 +138,12 @@ public class StackProblems {
                 st.push(ch);
             }
         }
+
+        StringBuilder res = new StringBuilder();
+        for (char c : st) {
+            res.append(c);
+        }
+        System.out.println(res.toString());
     }
 
     public static void main(String[] args) {
