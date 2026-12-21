@@ -148,13 +148,21 @@ public class StackProblems {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter question number (1-4): ");
-        if (!sc.hasNextInt()) {
-            sc.close();
-            return;
+        int choice;
+
+        if (args.length > 0) {
+            choice = Integer.parseInt(args[0]);
+        } else {
+            System.out.print("Enter question number (1-4): ");
+            if (!sc.hasNextInt()) {
+                sc.close();
+                return;
+            }
+            choice = sc.nextInt();
+            if (sc.hasNextLine()) {
+                sc.nextLine();
+            }
         }
-        int choice = sc.nextInt();
-        sc.nextLine();
 
         switch (choice) {
             case 1:
