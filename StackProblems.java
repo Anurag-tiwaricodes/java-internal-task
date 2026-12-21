@@ -29,6 +29,13 @@ public class StackProblems {
             }
             arr[++top] = x;
         }
+
+        int pop() {
+            if (isEmpty()) {
+                return -1;
+            }
+            return arr[top--];
+        }
     }
 
     public static void main(String[] args) {
