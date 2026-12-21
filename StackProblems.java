@@ -77,6 +77,12 @@ public class StackProblems {
         for (int i = 0; i < s.length(); i++) {
             st.push(s.charAt(i));
         }
+
+        StringBuilder rev = new StringBuilder();
+        while (!st.isEmpty()) {
+            rev.append(st.pop());
+        }
+        System.out.println(rev.toString());
     }
 
     public static void main(String[] args) {
