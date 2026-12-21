@@ -85,6 +85,16 @@ public class StackProblems {
         System.out.println(rev.toString());
     }
 
+    /*
+     * Q3. Valid Parentheses
+     * Given a string S containing only '(', ')', '{', '}', '[' and ']',
+     * check whether brackets are closed by the same type and in the right order.
+     * Print true if valid, false otherwise.
+     */
+    static void q3ValidParentheses(Scanner sc) {
+        String s = sc.nextLine();
+    }
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter question number (1-4): ");
