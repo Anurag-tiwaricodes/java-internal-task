@@ -121,6 +121,15 @@ public class StackProblems {
         System.out.println(isValid);
     }
 
+    /*
+     * Q4. Remove All Adjacent Duplicates in a String
+     * Given a lowercase string S, repeatedly remove two adjacent equal letters
+     * in a single pass using a stack and print the remaining string.
+     */
+    static void q4RemoveDuplicates(Scanner sc) {
+        String s = sc.nextLine();
+    }
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter question number (1-4): ");
