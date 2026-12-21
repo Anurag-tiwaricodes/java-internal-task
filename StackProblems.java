@@ -65,13 +65,17 @@ public class StackProblems {
         }
     }
 
+    static String readLineSafe(Scanner sc) {
+        return sc.hasNextLine() ? sc.nextLine() : "";
+    }
+
     /*
      * Q2. Reverse a String Using a Stack
      * Take a string S as input, push every character onto a stack,
      * then pop them one by one to build and print the reversed string.
      */
     static void q2ReverseString(Scanner sc) {
-        String s = sc.nextLine();
+        String s = readLineSafe(sc);
         Stack<Character> st = new Stack<>();
 
         for (int i = 0; i < s.length(); i++) {
@@ -92,7 +96,7 @@ public class StackProblems {
      * Print true if valid, false otherwise.
      */
     static void q3ValidParentheses(Scanner sc) {
-        String s = sc.nextLine();
+        String s = readLineSafe(sc);
         Stack<Character> st = new Stack<>();
         boolean isValid = true;
 
@@ -127,7 +131,7 @@ public class StackProblems {
      * in a single pass using a stack and print the remaining string.
      */
     static void q4RemoveDuplicates(Scanner sc) {
-        String s = sc.nextLine();
+        String s = readLineSafe(sc);
         Stack<Character> st = new Stack<>();
 
         for (int i = 0; i < s.length(); i++) {
