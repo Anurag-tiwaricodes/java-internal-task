@@ -93,10 +93,14 @@ public class StackProblems {
             return;
         }
         int choice = sc.nextInt();
+        sc.nextLine();
 
         switch (choice) {
             case 1:
                 q1StackUsingArray(sc);
+                break;
+            case 2:
+                q2ReverseString(sc);
                 break;
             default:
                 System.out.println("Invalid choice");
