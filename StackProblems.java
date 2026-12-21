@@ -138,6 +138,9 @@ public class StackProblems {
             case 2:
                 q2ReverseString(sc);
                 break;
+            case 3:
+                q3ValidParentheses(sc);
+                break;
             default:
                 System.out.println("Invalid choice");
         }
