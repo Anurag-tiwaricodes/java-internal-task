@@ -65,6 +65,15 @@ public class StackProblems {
         }
     }
 
+    /*
+     * Q2. Reverse a String Using a Stack
+     * Take a string S as input, push every character onto a stack,
+     * then pop them one by one to build and print the reversed string.
+     */
+    static void q2ReverseString(Scanner sc) {
+        String s = sc.nextLine();
+    }
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter question number (1-4): ");
